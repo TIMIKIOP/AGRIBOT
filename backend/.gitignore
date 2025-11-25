@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+
+# API keys
+*.env
+api_keys.txt
+
+# Models (optional)
+*.h5
+*.pkl
+
+# System
+.DS_Store
+
+# Logs
+*.log
+venv/
+__pycache__/
+*.pyc
+models/*.h5
+models/*.pkl
+models/*.txt
+.env
+*.csv

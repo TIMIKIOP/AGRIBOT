@@ -1,0 +1,30 @@
+=== MOBILE-NET REPORT ===
+              precision    recall  f1-score   support
+
+     Healthy       1.00      1.00      1.00        14
+   Leaf_Spot       0.94      1.00      0.97        15
+        Rust       1.00      0.93      0.97        15
+
+    accuracy                           0.98        44
+   macro avg       0.98      0.98      0.98        44
+weighted avg       0.98      0.98      0.98        44
+
+
+Accuracy: 97.73%
+
+=== RES-NET REPORT ===
+              precision    recall  f1-score   support
+
+     Healthy       1.00      1.00      1.00        14
+   Leaf_Spot       1.00      1.00      1.00        15
+        Rust       1.00      1.00      1.00        15
+
+    accuracy                           1.00        44
+   macro avg       1.00      1.00      1.00        44
+weighted avg       1.00      1.00      1.00        44
+
+
+Accuracy: 100.00%
+
+=== FINAL CONCLUSION ===
+ResNet50V2 performed better (100.00% vs 97.73%) — better for deeper feature learning.
